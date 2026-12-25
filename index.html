@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>無線量化拔罐系統｜雷 A Chuan 的碩士研究</title>
+<meta name="claude:search" content="碩士研究作品頁：具負壓與組織順應性無線監測的乾式拔罐系統。可瀏覽裝置照片、世代演進圖與參展紀錄。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5f7;--ink:#171b26;--mute:#566075;--line:#cfd5df;--screen:#27326b;--play:#d8432f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#12151d;--ink:#e9ecf3;--mute:#a3acc0;--line:#323a4d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#12151d;--ink:#e9ecf3;--mute:#a3acc0;--line:#323a4d}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Noto Sans TC",system-ui,sans-serif}
+main,header,footer{max-width:1040px;margin:auto;padding:0 20px}
+header{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-top:48px}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.25;font-weight:900;margin:0 0 16px}
+h2{font-size:1.6rem;margin:72px 0 16px;border-top:3px solid var(--ink);padding-top:16px}
+h3{margin:0 0 4px;font-size:1.15rem}p{max-width:42em}.m{color:var(--mute)}
+img{display:block;max-width:100%;height:auto;margin:auto;border-radius:6px}figure{margin:0}figcaption{font-size:.85rem;color:var(--mute);margin-top:8px}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));background:var(--screen);color:#fff;border-radius:10px;margin-top:40px}
+.read div{padding:20px 24px}.read b{display:block;font-size:1.4rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:start}
+ol{list-style:none;padding:0}ol li{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
+ol h3::before{content:"▶ ";color:var(--play);font-size:.8em}
+footer{padding-top:48px;padding-bottom:48px;font-size:.9rem;color:var(--mute)}
+@media(max-width:700px){header,ol li{grid-template-columns:1fr}}
+</style></head><body>
+<header><div><h1>讓拔罐治療<br>可以被量化</h1>
+<p>具負壓與組織順應性無線監測的乾式拔罐系統。傳統拔罐缺少客觀、可重現的數據，這套裝置在治療當下即時量測罐內壓力與皮膚隆起高度。</p>
+<p class="m">Wei-Chuan Lei，義守大學生物醫學工程學系</p></div>
+<figure><a href="v3.jpg" target="_blank"><img src="v3.jpg" alt="黑色圓形拔罐裝置，頂部觸控螢幕顯示壓力、距離與順應性" loading="lazy"></a><figcaption>最新版本：觸控螢幕直接顯示並設定參數</figcaption></figure></header><main>
+<div class="read"><div><b>壓力 · mmHg</b>壓力感測器搭配微型真空幫浦與洩壓閥</div><div><b>隆起高度 · mm</b>距離感測器量測罐內組織上升</div><div><b>組織順應性</b>即時顯示軟組織對負壓的反應</div></div>
+<h2>系統組成</h2><figure><a href="system.jpg" target="_blank"><img src="system.jpg" alt="六個拔罐裝置、主控螢幕、最新版裝置與筆電上的即時曲線" loading="lazy"></a><figcaption>碩班期間共製作 12 個裝置。圖中為 6 個裝置、主控單元、最新版裝置，以及 MATLAB 資料擷取畫面</figcaption></figure>
+<p>裝置內整合電池與氣動元件，不需外接氣泵。最新版以 ESP32-S3 觸控螢幕開發板為核心，經 USB Type-C 充電；多個裝置的數據可集中顯示於主控單元，並在電腦上記錄分析。</p>
+<p class="m">使用技術：ESP32-S3、壓力與距離感測、I2C、電源管理電路、無線傳輸、觸控 UI、MATLAB</p>
+<h2>拔罐裝置的演進</h2><figure><a href="evolution.jpg" target="_blank"><img src="evolution.jpg" alt="六階段演進圖：火罐、手動抽氣、真空幫浦、加裝感測器、無線系統、最新觸控版本" loading="lazy"></a><figcaption>從傳統火罐到無線量化系統（點圖可放大）</figcaption></figure>
+<ol><li><div><h3>早期版本（大學～碩一初期）</h3><p>方形外殼、OLED 螢幕與實體按鍵，整合幫浦、氣閥、電池與感測器。</p></div><figure><a href="v2.jpg" target="_blank"><img src="v2.jpg" alt="白色方形拔罐裝置與量尺" loading="lazy"></a><figcaption>早期版本</figcaption></figure></li>
+<li><div><h3>改良版本（碩班後期）</h3><p>改圓形外殼讓握持更方便，簡化內部電路板，換成觸控螢幕並重新設計操作介面。</p></div><figure><a href="v3.jpg" target="_blank"><img src="v3.jpg" alt="改良版圓形拔罐裝置" loading="lazy"></a><figcaption>改良版本</figcaption></figure></li></ol>
+<h2>發表與展出</h2><div class="two">
+<div><h3>2024 GCBME</h3><p class="m">碩一上學期，海報發表</p><figure><a href="gcbme.jpg" target="_blank"><img src="gcbme.jpg" alt="作者與研究海報合影" loading="lazy"></a><figcaption>GCBME 會場</figcaption></figure></div>
+<div><h3>2025 TSBME</h3><p class="m">畢業前，海報發表與實機展示</p><figure><a href="tsbme.jpg" target="_blank"><img src="tsbme.jpg" alt="作者手持最新版裝置站在海報旁" loading="lazy"></a><figcaption>TSBME 會場</figcaption></figure></div></div>
+<div style="margin-top:32px"><h3>2024 台灣醫療科技展</h3><p class="m">受邀參展，現場向來賓解說裝置</p><figure><a href="expo.jpg" target="_blank"><img src="expo.jpg" alt="義守大學攤位上向來賓解說拔罐裝置" loading="lazy"></a><figcaption>台灣醫療科技展</figcaption></figure></div>
+</main><footer>研究海報題目：An improved dry cupping system with wireless monitoring of pressure and tissue compliance during treatments<br>Wei-Chuan Lei, Ioannis Manousakas, Chien-Liang Chen</footer></body></html>
